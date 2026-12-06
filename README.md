@@ -145,6 +145,14 @@ audit instructions in [`lean/README.md`](lean/README.md).
 - `verification/` contains exact evidence and source-level trust checks.
 - `.zenodo.json` contains deposit metadata.
 
+## AI assistance
+
+This project was developed with extensive assistance from OpenAI Codex and
+Anthropic Claude in proof exploration, literature research, exact computation,
+adversarial review, and drafting. The author checked the arguments,
+computations, code, and cited sources, reviewed and edited all AI-assisted
+material, and assumes responsibility for all content.
+
 ## Citation
 
 The concept DOI for all versions is
