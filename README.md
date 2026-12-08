@@ -1,6 +1,6 @@
 # Integral Secant Distributions and Line-Code Obstructions for Complete \((k,n)\)-Arcs
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22087679-blue.svg)](https://doi.org/10.5281/zenodo.22087679)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22087679-blue.svg)](https://doi.org/10.5281/zenodo.22087679) · Originally published 2026-08-25 ([10.5281/zenodo.22087680](https://doi.org/10.5281/zenodo.22087680))
 
 ## Read the paper
 
