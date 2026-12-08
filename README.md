@@ -156,9 +156,7 @@ material, and assumes responsibility for all content.
 ## Citation
 
 The concept DOI for all versions is
-[`10.5281/zenodo.22087679`](https://doi.org/10.5281/zenodo.22087679). The
-first release, `v0.1.0`, has version DOI
-[`10.5281/zenodo.22087680`](https://doi.org/10.5281/zenodo.22087680).
+[`10.5281/zenodo.22087679`](https://doi.org/10.5281/zenodo.22087679).
 
 ## License
 
