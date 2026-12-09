@@ -1,5 +1,5 @@
 {
-  "content_sha256": "d540eba758686d85cc59c2717de20cceef52f86439212a7633e29086d7a2f56d",
+  "content_sha256": "ca9506b72b0a13b265d5e142640eb0844740d24981a66b4839c2126f9f12d970",
   "excluded_path_count": 2,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -76,26 +76,26 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "801191f48c0735f2c0ccef8a278ef5cdcfd5a91519374e2e9bbc2d10fac32050",
+      "sha256": "d9ffad3d70cc99bb5fdfe42e1c44905dd5e50cd2f49531a5b052311eb9b2ffd8",
       "source_blob": null
     },
     {
-      "bytes": 7426,
+      "bytes": 7502,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "a3f3d76974e2d3105f51139c30cf4d629e8cc749d60643be709e037de8533e78",
-      "source_blob": "96eb0822dff11471b47257da6c46c61deb4acf8f"
+      "sha256": "9ebb7f1eee20449436a23685ee67c2e4308c80bfbdc4af9785de7c92e5412378",
+      "source_blob": "acb70f9ca689be8520c19acc21cb090d990810a3"
     },
     {
-      "bytes": 10823,
+      "bytes": 10846,
       "mode": "100644",
       "path": "REVIEWER_GUIDE.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "d17ebff7f6016edf13bfe393737dffbd58ba6b2b8e5b19a8afda0b583d2496a8",
-      "source_blob": "e98afb9b6ed7571bbc2d4bf5280c13774c9c0fcc"
+      "sha256": "60031ecd6dde4c31766de1b9420c9e1b5ae1e59ae4d70daaaceef3d4e0ebc289",
+      "source_blob": "4b4b24bee58df1ffecb0f98b7dff8522fc770ae7"
     },
     {
       "bytes": 567,
@@ -125,22 +125,22 @@
       "source_blob": "9c425c26718995102f09f1f08b3c00621140748c"
     },
     {
-      "bytes": 195231,
+      "bytes": 195249,
       "mode": "100644",
       "path": "integral_secant_arcs.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "7c387c6c8a9199a8f4851fb4bc5c9bf95c6407f1836ad57ba00fe6e101c4b41b",
-      "source_blob": "7fbb2d5fe721337a8393e7f84c31e39bf59735d8"
+      "sha256": "d4c6b9860695c967f3d8b86768e24f7df24eb569ced5bdddd343638869e0f411",
+      "source_blob": "444b1a3e775008964b639820f1b04d2fd765e1a5"
     },
     {
-      "bytes": 7807,
+      "bytes": 7888,
       "mode": "100644",
       "path": "integral_secant_arcs.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "09fb97922c91bdb77f31a81e8da600ef947e1f1189131355e9e749576a930555",
-      "source_blob": "53983e592b1f2d02d16a992a40a293e402e4ab3a"
+      "sha256": "8b71b11aeb5173f9c3eafb0560267d3cd358dc28a19d337b104bf3bda9a3b779",
+      "source_blob": "a42982dc21d3ae44ebf243da3365cbc8673ae0cf"
     },
     {
       "bytes": 8,

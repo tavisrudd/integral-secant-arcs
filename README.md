@@ -1,4 +1,4 @@
-# Integral Secant Distributions and Line-Code Obstructions for Complete \((k,n)\)-Arcs
+# Integral Secant Distributions and Line-Code Obstructions for Complete (k,n)-Arcs
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22087679-blue.svg)](https://doi.org/10.5281/zenodo.22087679) · Originally published 2026-08-25 ([10.5281/zenodo.22087680](https://doi.org/10.5281/zenodo.22087680))
 
@@ -7,7 +7,7 @@
 [**Open the paper (PDF) →**](integral_secant_arcs.pdf)
 
 **Title:** *Integral Secant Distributions and Line-Code Obstructions for
-Complete \((k,n)\)-Arcs*
+Complete (k,n)-Arcs*
 
 A `(k,n)`-arc is a set of `k` points in a finite projective plane with at most
 `n` points on any line. It is complete when every external point lies on an
@@ -140,7 +140,7 @@ audit instructions in [`lean/README.md`](lean/README.md).
 - `sections/` contains the incidence theorem, arc applications, modular
   arguments, translations, and conclusion.
 - `formal-annotations.tex` defines the nonprinting claim-coverage macros.
-- `REVIEWER_GUIDE.md` maps the load-bearing proof and trust checks.
+- `REVIEWER_GUIDE.md` maps the main proof steps and the trust checks.
 - `lean/` is the pinned Mathlib-only partial formal companion.
 - `verification/` contains exact evidence and source-level trust checks.
 - `.zenodo.json` contains deposit metadata.
@@ -148,10 +148,11 @@ audit instructions in [`lean/README.md`](lean/README.md).
 ## AI assistance
 
 This project was developed with extensive assistance from OpenAI Codex and
-Anthropic Claude in proof exploration, literature research, exact computation,
-adversarial review, and drafting. The author checked the arguments,
-computations, code, and cited sources, reviewed and edited all AI-assisted
-material, and assumes responsibility for all content.
+Anthropic Claude. Under the author's direction, the systems assisted with
+proof exploration, literature research, exact computation, verification,
+and manuscript drafting and revision. The author checked the resulting
+arguments, computations, code, and cited sources, reviewed and edited all
+AI-assisted material, and assumes responsibility for all content.
 
 ## Citation
 

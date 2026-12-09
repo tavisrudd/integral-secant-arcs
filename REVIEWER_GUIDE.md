@@ -13,7 +13,7 @@ identity and integer feasibility condition in
 [`sections/03-maximal-secants.tex`](sections/03-maximal-secants.tex).  The
 rational parameter calculation is in
 [`sections/04-rational-parameters.tex`](sections/04-rational-parameters.tex).
-The load-bearing modular-repair step is in Section 5, the ternary line-code
+The modular-repair step, on which the main theorem depends, is in Section 5, the ternary line-code
 obstruction is in Section 6, and the characteristic-two argument follows it.
 
 ## Nine checks
