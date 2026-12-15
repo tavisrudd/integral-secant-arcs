@@ -4,7 +4,7 @@
 
 ## Read the paper
 
-[**Open the paper (PDF) →**](integral_secant_arcs.pdf)
+[**Open the paper (PDF) →**](https://tavisrudd.github.io/integral-secant-arcs/integral_secant_arcs.pdf)
 
 **Title:** *Integral Secant Distributions and Line-Code Obstructions for
 Complete (k,n)-Arcs*
