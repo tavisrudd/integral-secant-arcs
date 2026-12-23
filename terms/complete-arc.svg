@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 225" width="750" height="675" font-family="STIX Two Text, Georgia, serif" font-size="15">
+<circle cx="125" cy="128" r="49.0" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M125.00 30.00L209.87 177.00" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M209.87 177.00L40.13 177.00" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M40.13 177.00L125.00 30.00" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M125.00 30.00L125.00 177.00" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M209.87 177.00L82.56 103.50" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+<path d="M40.13 177.00L167.44 103.50" fill="none" stroke="var(--blue)" stroke-width="1.8"/>
+<circle cx="125.00" cy="30.00" r="6" fill="var(--ink)"/>
+<circle cx="209.87" cy="177.00" r="6" fill="var(--ink)"/>
+<circle cx="40.13" cy="177.00" r="6" fill="var(--ink)"/>
+<circle cx="125.00" cy="128.00" r="6" fill="var(--ink)"/>
+<circle cx="167.44" cy="103.50" r="6" fill="var(--paper)" stroke="var(--rust)" stroke-width="2.4"/>
+<circle cx="125.00" cy="177.00" r="6" fill="var(--paper)" stroke="var(--rust)" stroke-width="2.4"/>
+<circle cx="82.56" cy="103.50" r="6" fill="var(--paper)" stroke="var(--rust)" stroke-width="2.4"/>
+<text x="125.0" y="17.0" text-anchor="middle" fill="var(--ink)">3</text>
+<text x="224.9" y="191.0" text-anchor="middle" fill="var(--ink)">3</text>
+<text x="25.1" y="191.0" text-anchor="middle" fill="var(--ink)">3</text>
+<text x="138.0" y="119.0" text-anchor="middle" fill="var(--ink)">3</text>
+<text x="182.4" y="99.5" text-anchor="middle" fill="var(--ink)">2</text>
+<text x="125.0" y="199.0" text-anchor="middle" fill="var(--ink)">2</text>
+<text x="67.6" y="99.5" text-anchor="middle" fill="var(--ink)">2</text>
+</svg>

@@ -1,4 +1,4 @@
-\section{Introduction}
+\section{Introduction}\label{sec:introduction}\ReaderCites{AlabdullahHirschfeld,BMS,BastioniMicheli,KNS,BartoliTimpanella,LundSaraf,MurphyPetridis,BekerMitchellPiper,Ramani,SWmodp,SWeven,AdriaensenSzonyiWeiner,RuddSecantDefects}
 
 A \((k,n)\)-arc in a projective plane is a set of \(k\) points meeting every
 line in at most \(n\) points, with some line meeting it in exactly \(n\)
@@ -68,7 +68,7 @@ Equivalently,
 \]
 \imports{SWmodp:repair,SWmodp:small-codeword}
 \lean{characteristicThree_finalCoefficient}
-\end{theorem}
+\end{theorem}\ReaderCites{SWmodp}\ReaderInteractive{staircase}
 
 The incidence-mixing bound gives only \(q^2/3+q+O(1)\) in this regime.  The
 integer degree bounds first raise the linear coefficient to \(6/5\); a
@@ -131,7 +131,7 @@ average internal degree is an integer \(a>\lambda\) arises from exactly one
 ordered factorization \(\lambda=uv\).
 \imports{BMS:spectral-bound}
 \lean{coefficient_difference_factorization}
-\end{theorem}
+\end{theorem}\ReaderCites{BMS}\ReaderInteractive{family}
 
 Thus the strict improvement is not an isolated rounding effect.  At fixed
 coverage multiplicity there is one equality family for each divisor, and every
@@ -160,7 +160,7 @@ then
 \imports{SWeven:repair}
 \lean{characteristicTwo_odd_affine_bounds,
 characteristicTwo_even_affine_bounds}
-\end{theorem}
+\end{theorem}\ReaderCites{SWeven}
 
 The proof separates odd and even repair support.  The parity of the selected
 secant family fixes the parity of the support, while the symmetric difference
@@ -182,6 +182,9 @@ real relaxation.  The next two sections specialize to \(n\)-secants and
 prove Theorem~\ref{thm:factor-pair}.  The modular-stability section proves an
 intermediate characteristic-three bound, the line-code section proves
 Theorem~\ref{thm:characteristic-three}, and the next section proves
-Theorem~\ref{thm:characteristic-two}.  The final section gives the blocking-set and
-coding translations and records the exact computational checks used to guard
-the finite algebra.
+Theorem~\ref{thm:characteristic-two}.  Section~\ref{sec:translations} gives the
+blocking-set and coding translations, and Section~\ref{sec:conclusion} states
+the problems that remain.  No proof relies on a computation.  Exact checks of
+the finite algebra, over bounded parameter ranges, are in the directory
+\href{https://github.com/tavisrudd/integral-secant-arcs/tree/main/verification}{\texttt{verification/}}
+of the paper's repository.

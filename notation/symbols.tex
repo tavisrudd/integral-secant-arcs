@@ -1,0 +1,1296 @@
+% Scoped symbol definitions for the online Reader of
+% "Integral Secant Distributions and Line-Code Obstructions for Complete (k,n)-Arcs".
+% A definition holds in its scope: the opening, a section, a statement or a proof. An inner scope wins.
+
+% --- Title and abstract ---
+\ReaderSymbol{paper-start}{k}
+  {Arc size}{Positive integer}
+  {The number of points of the arc.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{n}
+  {Largest line intersection}{Positive integer}
+  {No line meets the arc in more than $n$ points, and some line meets it in exactly $n$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{q}
+  {Plane order}{Positive integer}
+  {The order of the projective plane. Each line has $q+1$ points, and each point lies on $q+1$ lines.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{\lambda}
+  {Coverage multiplicity}{Positive integer}
+  {Every point outside the arc is assumed to lie on at least $\lambda$ maximal secants. Completeness is the case $\lambda=1$.}
+  {}
+  {eq:lambda-coverage}
+\ReaderSymbol{paper-start}{u}
+  {First factor}{Positive integer}
+  {The first factor in the ordered factorization $\lambda=uv$.}
+  {}
+  {thm:factor-pair}
+\ReaderSymbol{paper-start}{v}
+  {Second factor}{Positive integer}
+  {The second factor in the ordered factorization $\lambda=uv$.}
+  {}
+  {thm:factor-pair}
+\ReaderSymbol{paper-start}{h}
+  {Exponent of the field order}{Positive integer}
+  {The plane has order $q=3^h$. Elsewhere the same letter is an offset of the number of secants.}
+  {}
+  {thm:characteristic-three}
+\ReaderSymbol{paper-start}{t_{2q/3+1}}
+  {Least size of a complete arc}{Function of the plane}
+  {The value $t_{2q/3+1}(2,q)$ is the least number of points of a complete $(k,2q/3+1)$-arc in the plane over the field of order $q$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{o}
+  {Smaller order}{Asymptotic notation}
+  {A term $o(q)$ divided by $q$ tends to zero.}
+  {}
+  {thm:characteristic-three}
+
+% --- Section 1: Introduction ---
+\ReaderUse{sec:introduction}{paper-start}{k}
+\ReaderUse{sec:introduction}{paper-start}{n}
+\ReaderUse{sec:introduction}{paper-start}{q}
+\ReaderUse{sec:introduction}{paper-start}{\lambda}
+\ReaderUse{sec:introduction}{paper-start}{u}
+\ReaderUse{sec:introduction}{paper-start}{v}
+\ReaderUse{sec:introduction}{paper-start}{o}
+\ReaderSymbol{sec:introduction}{\PG}
+  {Projective space}{Geometry}
+  {$\PG(2,q)$ is the projective plane over the field with $q$ elements. In general $\PG(r-1,q)$ is the projective space of dimension $r-1$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{t_n}
+  {Least size of a complete arc}{Function of the plane}
+  {The value $t_n(2,q)$ is the least $k$ for which $\PG(2,q)$ has a complete $(k,n)$-arc.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{O}
+  {Bounded multiple}{Asymptotic notation}
+  {A term $O(f)$ is at most a constant times $f$ in absolute value. Subscripts, as in $O_{u,v}(1)$, list what the constant may depend on.}
+  {}
+  {thm:factor-pair}
+\ReaderAlias{sec:introduction}{O}{O_{u,v}}
+\ReaderSymbol{sec:introduction}{p}
+  {Characteristic}{Prime}
+  {The prime of which the field order $q$ is a power.}
+  {}
+  {sec:modular-stability}
+\ReaderSymbol{sec:introduction}{d}
+  {Sum of the factors plus one}{Integer}
+  {The number $d=u+v+1$. The family has $q=dm$.}
+  {}
+  {thm:factor-pair}
+\ReaderSymbol{sec:introduction}{h}
+  {Secant offset}{Integer}
+  {The difference between the number of maximal secants and its main term $ud(v+1)m$.}
+  {}
+  {proof-thm:factor-pair}
+\ReaderSymbol{sec:introduction}{c_{\mathrm{bal}}}
+  {Balanced coefficient}{Rational number}
+  {The height at which the coverage line $L$ and the pair-count line $C$ cross.}
+  {}
+  {eq:c-balanced}
+\ReaderSymbol{sec:introduction}{h_*}
+  {Crossing point}{Rational number}
+  {The real value of $h$ with $L(h_*)=C(h_*)=c_{\mathrm{bal}}$. It need not be a whole number.}
+  {}
+  {eq:h-star}
+\ReaderSymbol{sec:introduction}{\mu}
+  {Slope of the pair-count line}{Positive rational number}
+  {The rate at which the bound $C(h)$ rises with $h$.}
+  {}
+  {eq:c-integer}
+\ReaderSymbol{sec:introduction}{L}
+  {Coverage line}{Decreasing linear function}
+  {The lower bound $L(h)=d-h/u$ on the linear coefficient, from coverage of every external point.}
+  {}
+  {eq:c-integer}
+\ReaderSymbol{sec:introduction}{C}
+  {Pair-count line}{Increasing linear function}
+  {The lower bound $C(h)=c_{\mathrm{bal}}+\mu(h-h_*)$ on the linear coefficient, from the integer pair count.}
+  {}
+  {eq:c-integer}
+\ReaderSymbol{sec:introduction}{c_{\mathbb Z}}
+  {Integer coefficient}{Rational number}
+  {The least value of $\max\{L(h),C(h)\}$ over all integers $h$. It is the linear coefficient in the bound.}
+  {}
+  {eq:c-integer}
+\ReaderSymbol{sec:introduction}{r}
+  {Code dimension}{Integer}
+  {The dimension of the linear code whose columns are points of $\PG(r-1,q)$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{[k,r,k-n]_q}
+  {Code parameters}{Length, dimension and minimum distance}
+  {A linear code over the field with $q$ elements, of length $k$, dimension $r$ and minimum distance $k-n$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\mathbb Z}
+  {Integers}{Set of numbers}
+  {The set of all whole numbers.}
+  {}
+  {sec:introduction}
+\ReaderUse{thm:characteristic-three}{paper-start}{h}
+\ReaderUse{thm:characteristic-three}{paper-start}{t_{2q/3+1}}
+\ReaderSymbol{thm:characteristic-three}{\varepsilon}
+  {Tolerance}{Positive real number}
+  {Any fixed loss allowed in the coefficient $5/3$. The bound holds once $q$ is large enough for this $\varepsilon$.}
+  {}
+  {thm:characteristic-three}
+\ReaderSymbol{thm:characteristic-three}{h_0}
+  {Threshold exponent}{Integer}
+  {The bound holds for every $h\ge h_0$. The threshold depends on $\varepsilon$.}
+  {}
+  {thm:characteristic-three}
+\ReaderSymbol{thm:factor-pair}{m}
+  {Scale of the family}{Positive integer}
+  {The parameter that grows along the family, with $q=dm$ and $n=(u+1)m+1$.}
+  {}
+  {thm:factor-pair}
+\ReaderSymbol{thm:factor-pair}{c_{\mathrm{mix}}}
+  {Incidence-mixing coefficient}{Rational number}
+  {The linear coefficient of the classical bound, which uses real averages.}
+  {}
+  {thm:factor-pair}
+\ReaderSymbol{thm:factor-pair}{a}
+  {Limiting internal degree}{Integer}
+  {The limit of the average number of $n$-secants through a point of the arc, assumed here to be an integer greater than $\lambda$.}
+  {}
+  {thm:factor-pair}
+\ReaderSymbol{thm:characteristic-two}{h}
+  {Exponent of the field order}{Positive integer}
+  {The plane has order $q=2^h$.}
+  {}
+  {thm:characteristic-two}
+\ReaderSymbol{thm:characteristic-two}{\varepsilon}
+  {Tolerance}{Positive real number}
+  {Any fixed loss allowed in the coefficient $73/48$.}
+  {}
+  {thm:characteristic-two}
+\ReaderSymbol{thm:characteristic-two}{h_0}
+  {Threshold exponent}{Integer}
+  {The bound holds for every $h\ge h_0$. The threshold depends on $\varepsilon$.}
+  {}
+  {thm:characteristic-two}
+
+% --- Section 2: Sharp integer degree bounds ---
+\ReaderSymbol{sec:integer-envelopes}{N}
+  {Length of the sequence}{Positive integer}
+  {The number of integers in the sequence.}
+  {}
+  {sec:integer-envelopes}
+\ReaderSymbol{sec:integer-envelopes}{R}
+  {Sum of the sequence}{Nonnegative integer}
+  {The fixed total of the $N$ integers.}
+  {}
+  {sec:integer-envelopes}
+\ReaderSymbol{sec:integer-envelopes}{a}
+  {Balanced quotient}{Nonnegative integer}
+  {The quotient of $R$ by $N$. In a balanced sequence every term is $a$ or $a+1$.}
+  {}
+  {sec:integer-envelopes}
+\ReaderSymbol{sec:integer-envelopes}{w}
+  {Remainder}{Nonnegative integer}
+  {What is left after dividing. For $\Phimin$ it is the remainder of $R$ by $N$. For $\Phimax$ it is the remainder of $E$ by $U-L$.}
+  {}
+  {sec:integer-envelopes}
+\ReaderSymbol{sec:integer-envelopes}{L}
+  {Lower bound for each term}{Integer}
+  {Every term of the sequence is at least $L$.}
+  {}
+  {sec:integer-envelopes}
+\ReaderSymbol{sec:integer-envelopes}{U}
+  {Upper bound for each term}{Integer}
+  {Every term of the sequence is at most $U$.}
+  {}
+  {sec:integer-envelopes}
+\ReaderSymbol{sec:integer-envelopes}{E}
+  {Total above the lower bound}{Nonnegative integer}
+  {The sum $R-NL$ that remains when each term has its least value $L$.}
+  {}
+  {sec:integer-envelopes}
+\ReaderSymbol{sec:integer-envelopes}{t}
+  {Number of filled terms}{Nonnegative integer}
+  {The number of terms raised from $L$ all the way to $U$ in the sequence with the most pairs.}
+  {}
+  {sec:integer-envelopes}
+\ReaderSymbol{sec:integer-envelopes}{\Phimin}
+  {Least pair count}{Function of N and R}
+  {The least value of $\sum_i\binomtwo{z_i}$ for $N$ integers with sum $R$.}
+  {}
+  {lem:degree-extrema}
+\ReaderSymbol{sec:integer-envelopes}{\Phimax}
+  {Greatest pair count}{Function of N, L, U and R}
+  {The greatest value of $\sum_i\binomtwo{z_i}$ for $N$ integers between $L$ and $U$ with sum $R$.}
+  {}
+  {lem:degree-extrema}
+\ReaderSymbol{sec:integer-envelopes}{z_i}
+  {Term of the sequence}{Integer}
+  {The term with index $i$ in a sequence of $N$ integers with sum $R$.}
+  {}
+  {eq:balancing-loss}
+\ReaderAlias{sec:integer-envelopes}{z_i}{z_1,z_N}
+\ReaderSymbol{sec:integer-envelopes}{i}
+  {Index}{Integer from 1 to N}
+  {The position of a term in the sequence.}
+  {}
+  {eq:balancing-loss}
+\ReaderSymbol{sec:integer-envelopes}{O}
+  {Bounded multiple}{Asymptotic notation}
+  {A term $O(m)$ is at most a constant times $m$ in absolute value.}
+  {}
+  {sec:integer-envelopes}
+\ReaderSymbol{sec:integer-envelopes}{m}
+  {Scale of the family}{Positive integer}
+  {The growing parameter of the later families, in which $q$ is a fixed multiple of $m$.}
+  {}
+  {thm:factor-pair}
+\ReaderSymbol{proof-lem:degree-extrema}{z_j}
+  {Another term of the sequence}{Integer}
+  {The term that receives a unit from $z_i$ in the exchange.}
+  {}
+  {proof-lem:degree-extrema}
+\ReaderSymbol{thm:paired-envelope}{\mathcal D}
+  {Symmetric design}{Block design}
+  {A set of $v$ points with $v$ blocks of $K$ points each. Any two points lie in exactly $\Lambda$ common blocks, and any two blocks share exactly $\Lambda$ points.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{v}
+  {Number of points of the design}{Positive integer}
+  {The number of points, which equals the number of blocks.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{K}
+  {Block size}{Positive integer}
+  {The number of points in each block of the design.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{\Lambda}
+  {Pair number of the design}{Positive integer}
+  {The number of points shared by any two blocks. In a projective plane it is one.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{A}
+  {First point class}{Set of points}
+  {One part of the partition of the points. Every selected block meets it in $s$ points. For an arc this is the arc itself.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{B}
+  {Second point class}{Set of points}
+  {The points outside $A$. Every selected block meets it in $K-s$ points.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{\cS}
+  {Selected blocks}{Family of blocks}
+  {The $T$ blocks whose pairs are counted. For an arc these are its maximal secants.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{T}
+  {Number of selected blocks}{Nonnegative integer}
+  {The size of the family $\cS$.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{s}
+  {Intersection with the first class}{Integer}
+  {Every selected block contains exactly $s$ points of $A$.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{x}
+  {Point of the design}{Point}
+  {Any point of $A$ or $B$.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{z_x}
+  {Degree of a point}{Nonnegative integer}
+  {The number of selected blocks that contain $x$.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{L_x}
+  {Lower bound for a degree}{Integer}
+  {A known lower bound for $z_x$.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{U_x}
+  {Upper bound for a degree}{Integer}
+  {A known upper bound for $z_x$.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{P_A^-}
+  {Least pair count on A}{Integer}
+  {The least value of $\sum_{x\in A}\binomtwo{z_x}$ allowed by the bounds on the degrees and their total.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{P_A^+}
+  {Greatest pair count on A}{Integer}
+  {The greatest value of $\sum_{x\in A}\binomtwo{z_x}$ allowed by the bounds on the degrees and their total.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{P_B^-}
+  {Least pair count on B}{Integer}
+  {The least value of $\sum_{x\in B}\binomtwo{z_x}$ allowed by the bounds on the degrees and their total.}
+  {}
+  {thm:paired-envelope}
+\ReaderSymbol{thm:paired-envelope}{P_B^+}
+  {Greatest pair count on B}{Integer}
+  {The greatest value of $\sum_{x\in B}\binomtwo{z_x}$ allowed by the bounds on the degrees and their total.}
+  {}
+  {thm:paired-envelope}
+\ReaderUse{proof-thm:paired-envelope}{thm:paired-envelope}{\Lambda}
+\ReaderUse{proof-thm:paired-envelope}{thm:paired-envelope}{A}
+\ReaderUse{proof-thm:paired-envelope}{thm:paired-envelope}{B}
+\ReaderUse{proof-thm:paired-envelope}{thm:paired-envelope}{\cS}
+\ReaderUse{proof-thm:paired-envelope}{thm:paired-envelope}{T}
+\ReaderUse{proof-thm:paired-envelope}{thm:paired-envelope}{x}
+\ReaderUse{proof-thm:paired-envelope}{thm:paired-envelope}{z_x}
+\ReaderSymbol{proof-thm:paired-envelope}{S_1}
+  {First block of a pair}{Selected block}
+  {The first block in an ordered pair of distinct selected blocks.}
+  {}
+  {proof-thm:paired-envelope}
+\ReaderSymbol{proof-thm:paired-envelope}{S_2}
+  {Second block of a pair}{Selected block}
+  {The second block in an ordered pair of distinct selected blocks.}
+  {}
+  {proof-thm:paired-envelope}
+\ReaderUse{cor:mixing-relaxation}{thm:paired-envelope}{K}
+\ReaderUse{cor:mixing-relaxation}{thm:paired-envelope}{\Lambda}
+\ReaderUse{cor:mixing-relaxation}{thm:paired-envelope}{A}
+\ReaderUse{cor:mixing-relaxation}{thm:paired-envelope}{B}
+\ReaderUse{cor:mixing-relaxation}{thm:paired-envelope}{\cS}
+\ReaderUse{cor:mixing-relaxation}{thm:paired-envelope}{T}
+\ReaderUse{cor:mixing-relaxation}{thm:paired-envelope}{s}
+\ReaderUse{proof-cor:mixing-relaxation}{thm:paired-envelope}{v}
+\ReaderUse{proof-cor:mixing-relaxation}{thm:paired-envelope}{K}
+\ReaderUse{proof-cor:mixing-relaxation}{thm:paired-envelope}{\Lambda}
+\ReaderUse{proof-cor:mixing-relaxation}{thm:paired-envelope}{A}
+\ReaderUse{proof-cor:mixing-relaxation}{thm:paired-envelope}{B}
+\ReaderUse{proof-cor:mixing-relaxation}{thm:paired-envelope}{T}
+\ReaderUse{proof-cor:mixing-relaxation}{thm:paired-envelope}{s}
+
+% --- Section 3: The distribution of n-secants ---
+\ReaderUse{sec:n-secants}{paper-start}{k}
+\ReaderUse{sec:n-secants}{paper-start}{n}
+\ReaderUse{sec:n-secants}{paper-start}{q}
+\ReaderUse{sec:n-secants}{paper-start}{\lambda}
+\ReaderSymbol{sec:n-secants}{\mathcal K}
+  {The arc}{Set of points}
+  {A $(k,n)$-arc in a projective plane of order $q$.}
+  {}
+  {sec:n-secants}
+\ReaderSymbol{sec:n-secants}{i}
+  {Intersection size}{Nonnegative integer}
+  {An $i$-secant is a line that meets the arc in exactly $i$ points.}
+  {}
+  {sec:n-secants}
+\ReaderSymbol{sec:n-secants}{\tau_i}
+  {Number of i-secants}{Nonnegative integer}
+  {The number of lines that meet the arc in exactly $i$ points.}
+  {}
+  {sec:n-secants}
+\ReaderSymbol{sec:n-secants}{\rho_i}
+  {Secants through a point of the arc}{Function on the arc}
+  {The number of $i$-secants through a point $P\in\mathcal K$.}
+  {}
+  {sec:n-secants}
+\ReaderSymbol{sec:n-secants}{\sigma_i}
+  {Secants through an external point}{Function outside the arc}
+  {The number of $i$-secants through a point $Q\notin\mathcal K$.}
+  {}
+  {sec:n-secants}
+\ReaderSymbol{sec:n-secants}{P}
+  {Point of the arc}{Point}
+  {A point of $\mathcal K$.}
+  {}
+  {sec:n-secants}
+\ReaderSymbol{sec:n-secants}{Q}
+  {External point}{Point}
+  {A point of the plane outside $\mathcal K$.}
+  {}
+  {sec:n-secants}
+\ReaderSymbol{sec:n-secants}{b}
+  {Number of external points}{Nonnegative integer}
+  {The number $q^2+q+1-k$ of points outside the arc.}
+  {}
+  {sec:n-secants}
+\ReaderSymbol{sec:n-secants}{\tau}
+  {External points on a maximal secant}{Nonnegative integer}
+  {The number $q+1-n$ of points on an $n$-secant that are not in the arc.}
+  {}
+  {sec:n-secants}
+\ReaderSymbol{sec:n-secants}{T}
+  {Number of maximal secants}{Positive integer}
+  {The number of lines that meet the arc in exactly $n$ points.}
+  {}
+  {sec:n-secants}
+\ReaderAlias{sec:n-secants}{T}{\tau_n}
+\ReaderSymbol{sec:n-secants}{\rho_n}
+  {Internal degree}{Function on the arc}
+  {The number of $n$-secants through a point $P\in\mathcal K$.}
+  {}
+  {lem:pencil-bounds}
+\ReaderSymbol{sec:n-secants}{\sigma_n}
+  {External degree}{Function outside the arc}
+  {The number of $n$-secants through a point $Q\notin\mathcal K$. Completeness says that it is always at least one.}
+  {}
+  {lem:pencil-bounds}
+\ReaderSymbol{sec:n-secants}{D}
+  {Cap on internal degrees}{Nonnegative integer}
+  {The number $\lfloor(k-1)/(n-1)\rfloor$. No point of the arc lies on more than $D$ maximal secants.}
+  {}
+  {eq:pencil-bounds}
+\ReaderSymbol{sec:n-secants}{M}
+  {Cap on external degrees}{Nonnegative integer}
+  {The number $\lfloor k/n\rfloor$. No external point lies on more than $M$ maximal secants.}
+  {}
+  {eq:pencil-bounds}
+\ReaderUse{sec:n-secants}{sec:integer-envelopes}{\Phimin}
+\ReaderUse{sec:n-secants}{sec:integer-envelopes}{\Phimax}
+\ReaderSymbol{sec:n-secants}{v_{\mathcal K}}
+  {Internal remainder}{Integer from 0 to k minus 1}
+  {The remainder of $nT$ on division by $k$.}
+  {}
+  {eq:integer-incidence-bound}
+\ReaderSymbol{sec:n-secants}{v_{\mathrm{ext}}}
+  {External remainder}{Integer from 0 to b minus 1}
+  {The remainder of $\tau T$ on division by $b$.}
+  {}
+  {eq:integer-incidence-bound}
+
+% --- Section 4: Rational equality parameters ---
+\ReaderUse{sec:rational-parameters}{paper-start}{k}
+\ReaderUse{sec:rational-parameters}{paper-start}{n}
+\ReaderUse{sec:rational-parameters}{paper-start}{q}
+\ReaderUse{sec:rational-parameters}{paper-start}{\lambda}
+\ReaderUse{sec:rational-parameters}{paper-start}{u}
+\ReaderUse{sec:rational-parameters}{paper-start}{v}
+\ReaderUse{sec:rational-parameters}{sec:n-secants}{T}
+\ReaderUse{sec:rational-parameters}{sec:n-secants}{b}
+\ReaderUse{sec:rational-parameters}{sec:integer-envelopes}{\Phimin}
+\ReaderUse{sec:rational-parameters}{sec:introduction}{h_*}
+\ReaderSymbol{sec:rational-parameters}{\alpha}
+  {Limiting line density}{Number between 0 and 1}
+  {The limit of $n/q$ along the family.}
+  {}
+  {sec:rational-parameters}
+\ReaderSymbol{sec:rational-parameters}{\beta}
+  {Limiting arc density}{Number between 0 and 1}
+  {The limit of $k/q^2$ along the family.}
+  {}
+  {sec:rational-parameters}
+\ReaderSymbol{sec:rational-parameters}{a}
+  {Limiting internal degree}{Integer}
+  {The limit of the average number of $n$-secants through a point of the arc. For the factorization $\lambda=uv$ it equals $(u+1)(v+1)$.}
+  {}
+  {lem:rational-parameters}
+\ReaderSymbol{sec:rational-parameters}{d}
+  {Difference of the limiting degrees}{Integer}
+  {The number $a-\lambda$, which equals $u+v+1$ for the factorization $\lambda=uv$. The family has $q=dm$.}
+  {}
+  {lem:rational-parameters}
+\ReaderSymbol{sec:rational-parameters}{m}
+  {Scale of the family}{Positive integer}
+  {The parameter that grows along the family, with $q=dm$ and $n=(u+1)m+1$.}
+  {}
+  {lem:secant-number-near-equality}
+\ReaderSymbol{sec:rational-parameters}{c_m}
+  {Linear coefficient of the arc size}{Bounded real number}
+  {The coefficient of $m$ in $k=udm^2+c_mm+e_m$.}
+  {}
+  {lem:secant-number-near-equality}
+\ReaderSymbol{sec:rational-parameters}{e_m}
+  {Bounded part of the arc size}{Bounded real number}
+  {The last term in $k=udm^2+c_mm+e_m$.}
+  {}
+  {lem:secant-number-near-equality}
+\ReaderSymbol{sec:rational-parameters}{F}
+  {Least excess of pairs}{Function of T}
+  {The least number of pairs of maximal secants that the degrees require, minus the number $\binom T2$ that exist. An arc must have $F(T)\le0$.}
+  {}
+  {eq:F-definition}
+\ReaderSymbol{sec:rational-parameters}{O}
+  {Bounded multiple}{Asymptotic notation}
+  {A term $O(f)$ is at most a constant times $f$ in absolute value. Subscripts list what the constant may depend on.}
+  {}
+  {lem:secant-number-near-equality}
+\ReaderAlias{sec:rational-parameters}{O}{O_{u,v},O_{u,v,C,K}}
+\ReaderSymbol{lem:secant-number-near-equality}{C}
+  {Bound for the linear coefficient}{Nonnegative constant}
+  {A fixed bound with $|c_m|\le C$.}
+  {}
+  {lem:secant-number-near-equality}
+\ReaderSymbol{lem:secant-number-near-equality}{K}
+  {Bound for the bounded part}{Nonnegative constant}
+  {A fixed bound with $|e_m|\le K$.}
+  {}
+  {lem:secant-number-near-equality}
+\ReaderUse{proof-lem:secant-number-near-equality}{lem:secant-number-near-equality}{C}
+\ReaderUse{proof-lem:secant-number-near-equality}{lem:secant-number-near-equality}{K}
+\ReaderSymbol{proof-lem:secant-number-near-equality}{T_*}
+  {Main term of the secant number}{Positive integer}
+  {The number $ud(v+1)m$.}
+  {}
+  {proof-lem:secant-number-near-equality}
+\ReaderSymbol{proof-lem:secant-number-near-equality}{T_0}
+  {Least secant number}{Positive integer}
+  {The least integer $T$ for which the maximal secants can cover every external point $\lambda$ times.}
+  {}
+  {eq:T-minimum}
+\ReaderSymbol{proof-lem:secant-number-near-equality}{r_m}
+  {Offset of the least secant number}{Bounded integer}
+  {The difference $T_0-T_*$.}
+  {}
+  {eq:T-minimum}
+\ReaderSymbol{proof-lem:secant-number-near-equality}{R_0}
+  {Bound for the offset}{Constant}
+  {A constant with $|r_m|\le R_0$ for every $m$.}
+  {}
+  {proof-lem:secant-number-near-equality}
+\ReaderSymbol{proof-lem:secant-number-near-equality}{A}
+  {Bound at the left endpoint}{Constant}
+  {A constant with $|F(T_0)|\le Am$ for large $m$.}
+  {}
+  {eq:F-left-bound}
+\ReaderSymbol{proof-lem:secant-number-near-equality}{\Delta}
+  {Forward difference}{Operator}
+  {$\Delta F(T)$ is the increase $F(T+1)-F(T)$.}
+  {}
+  {eq:F-difference}
+\ReaderSymbol{proof-lem:secant-number-near-equality}{i}
+  {Summation index}{Nonnegative integer}
+  {The index of a floor in the sum.}
+  {}
+  {eq:F-difference}
+\ReaderSymbol{proof-lem:secant-number-near-equality}{s}
+  {Distance from the left endpoint}{Nonnegative integer}
+  {The secant number is written as $T_0+s$.}
+  {}
+  {eq:F-first-regime}
+\ReaderSymbol{proof-lem:secant-number-near-equality}{S}
+  {Length of the possible range}{Fixed integer}
+  {A constant for which $F(T_0+s)>0$ whenever $S\le s\le vm$.}
+  {}
+  {eq:F-positive-first-regime}
+\ReaderSymbol{proof-lem:secant-number-near-equality}{x}
+  {Real number}{Real number}
+  {Any real number in the inequality $\lfloor x\rfloor\ge x-1$.}
+  {}
+  {proof-lem:secant-number-near-equality}
+\ReaderSymbol{lem:rational-parameters}{\mathbb Q}
+  {Rational numbers}{Set of numbers}
+  {The set of all rational numbers.}
+  {}
+  {lem:rational-parameters}
+\ReaderUse{lem:rational-parameters}{sec:introduction}{\mathbb Z}
+\ReaderUse{proof-thm:factor-pair}{sec:introduction}{h}
+\ReaderUse{proof-thm:factor-pair}{sec:introduction}{L}
+\ReaderUse{proof-thm:factor-pair}{sec:introduction}{C}
+\ReaderUse{proof-thm:factor-pair}{sec:introduction}{c_{\mathbb Z}}
+\ReaderUse{proof-thm:factor-pair}{sec:introduction}{c_{\mathrm{bal}}}
+\ReaderUse{proof-thm:factor-pair}{thm:factor-pair}{c_{\mathrm{mix}}}
+\ReaderSymbol{prop:simultaneous-equality}{M_0}
+  {Common denominator}{Positive integer}
+  {The number $2uv+u+v$, the denominator in the formulas for $h_*$ and $c_{\mathrm{bal}}$.}
+  {}
+  {prop:simultaneous-equality}
+\ReaderUse{proof-prop:simultaneous-equality}{prop:simultaneous-equality}{M_0}
+
+% --- Section 5: Modular stability and completeness ---
+\ReaderUse{sec:modular-stability}{sec:n-secants}{k}
+\ReaderUse{sec:modular-stability}{sec:n-secants}{n}
+\ReaderUse{sec:modular-stability}{sec:n-secants}{q}
+\ReaderUse{sec:modular-stability}{sec:n-secants}{\lambda}
+\ReaderUse{sec:modular-stability}{sec:n-secants}{\mathcal K}
+\ReaderUse{sec:modular-stability}{sec:n-secants}{T}
+\ReaderUse{sec:modular-stability}{sec:n-secants}{\rho_n}
+\ReaderUse{sec:modular-stability}{sec:n-secants}{\sigma_n}
+\ReaderUse{sec:modular-stability}{sec:n-secants}{P}
+\ReaderUse{sec:modular-stability}{sec:n-secants}{Q}
+\ReaderUse{sec:modular-stability}{sec:n-secants}{b}
+\ReaderUse{sec:modular-stability}{sec:rational-parameters}{u}
+\ReaderUse{sec:modular-stability}{sec:rational-parameters}{v}
+\ReaderUse{sec:modular-stability}{sec:rational-parameters}{a}
+\ReaderUse{sec:modular-stability}{sec:rational-parameters}{m}
+\ReaderUse{sec:modular-stability}{sec:rational-parameters}{O}
+\ReaderUse{sec:modular-stability}{sec:rational-parameters}{c_m}
+\ReaderUse{sec:modular-stability}{sec:rational-parameters}{F}
+\ReaderUse{sec:modular-stability}{sec:rational-parameters}{\Phimin}
+\ReaderUse{sec:modular-stability}{sec:introduction}{\PG}
+\ReaderUse{sec:modular-stability}{sec:introduction}{p}
+\ReaderUse{sec:modular-stability}{sec:introduction}{h}
+\ReaderUse{sec:modular-stability}{sec:introduction}{L}
+\ReaderSymbol{sec:modular-stability}{e}
+  {Exponent of the field order}{Positive integer}
+  {The order of the field is $q=p^e$.}
+  {}
+  {sec:modular-stability}
+\ReaderSymbol{sec:modular-stability}{\mathcal L^*}
+  {Dual set of maximal secants}{Set of points in the dual plane}
+  {Each $n$-secant of the arc is one point of $\mathcal L^*$. The dual line of a point $X$ contains as many of them as there are $n$-secants through $X$.}
+  {}
+  {sec:modular-stability}
+\ReaderSymbol{sec:modular-stability}{X}
+  {Point of the plane}{Point}
+  {Any point of the original plane, on or off the arc.}
+  {}
+  {sec:modular-stability}
+\ReaderSymbol{sec:modular-stability}{\delta}
+  {Number of wrong lines}{Nonnegative integer}
+  {The number of lines of the plane whose intersection size is not in the prescribed residue class modulo $p$.}
+  {}
+  {sec:modular-stability}
+\ReaderSymbol{sec:modular-stability}{d}
+  {Difference of the limiting degrees}{Power of the characteristic}
+  {The number $u+v+1=a-\lambda$. In this section it is a power of $p$, so $a$ and $\lambda$ agree modulo $p$.}
+  {}
+  {sec:modular-stability}
+\ReaderSymbol{sec:modular-stability}{j}
+  {Exponent of the difference}{Positive integer}
+  {The difference of the two limiting degrees is $d=p^j$.}
+  {}
+  {prop:rational-family-stability}
+\ReaderSymbol{sec:modular-stability}{r}
+  {Size of the repair support}{Nonnegative integer}
+  {The number of points of the dual plane whose multiplicity is changed, by an amount that is not zero modulo $p$.}
+  {}
+  {lem:repair-support}
+\ReaderSymbol{sec:modular-stability}{c}
+  {Limiting linear coefficient}{Real number}
+  {The limit of the coefficient of $m$ in the arc size, as in $k=udm^2+cm+o(m)$.}
+  {}
+  {lem:repair-support}
+\ReaderSymbol{sec:modular-stability}{o}
+  {Smaller order}{Asymptotic notation}
+  {A term $o(m)$ divided by $m$ tends to zero, and a term $o(1)$ tends to zero.}
+  {}
+  {lem:repair-support}
+\ReaderUse{lem:repair-support}{sec:introduction}{\mathbb Z}
+\ReaderUse{proof-prop:characteristic-three-modular-bound}{sec:introduction}{\mathbb Z}
+\ReaderSymbol{proof-prop:rational-family-stability}{b_0}
+  {Lower balanced degree}{Integer}
+  {The integer part of $nT/k$. It is $a-1$ or $a$.}
+  {}
+  {proof-prop:rational-family-stability}
+\ReaderSymbol{proof-prop:rational-family-stability}{z}
+  {Possible degree}{Integer}
+  {Any integer that a degree could equal.}
+  {}
+  {proof-prop:rational-family-stability}
+\ReaderSymbol{proof-lem:no-uncorrected-characteristic-three}{D}
+  {Signed internal deficiency}{Integer}
+  {The number $4k-nT$, which is the sum of $4-\rho_n(P)$ over the points of the arc.}
+  {}
+  {proof-lem:no-uncorrected-characteristic-three}
+\ReaderSymbol{proof-lem:no-uncorrected-characteristic-three}{E}
+  {External excess}{Nonnegative integer}
+  {The sum of $\sigma_n(Q)-1$ over the external points.}
+  {}
+  {proof-lem:no-uncorrected-characteristic-three}
+\ReaderSymbol{prop:characteristic-three-modular-bound}{\varepsilon}
+  {Tolerance}{Positive real number}
+  {Any fixed loss allowed in the coefficient $4/3$.}
+  {}
+  {prop:characteristic-three-modular-bound}
+\ReaderUse{proof-prop:characteristic-three-modular-bound}{prop:characteristic-three-modular-bound}{\varepsilon}
+\ReaderUse{proof-prop:characteristic-three-modular-bound}{proof-lem:no-uncorrected-characteristic-three}{D}
+\ReaderUse{proof-prop:characteristic-three-modular-bound}{proof-lem:no-uncorrected-characteristic-three}{E}
+\ReaderSymbol{proof-prop:characteristic-three-modular-bound}{z}
+  {Possible degree}{Nonnegative integer}
+  {Any nonnegative integer that a degree could equal.}
+  {}
+  {proof-prop:characteristic-three-modular-bound}
+\ReaderSymbol{proof-prop:characteristic-three-modular-bound}{r_{\min}}
+  {Least size of a repair}{Function of h}
+  {The least number of repair points that the offset $h$ allows. It is two when $h\equiv1\pmod3$ and one otherwise.}
+  {}
+  {proof-prop:characteristic-three-modular-bound}
+
+% --- Section 6: A ternary line-code obstruction ---
+\ReaderUse{sec:line-code-obstruction}{sec:modular-stability}{n}
+\ReaderUse{sec:line-code-obstruction}{sec:modular-stability}{q}
+\ReaderUse{sec:line-code-obstruction}{sec:modular-stability}{\PG}
+\ReaderUse{sec:line-code-obstruction}{sec:modular-stability}{p}
+\ReaderUse{sec:line-code-obstruction}{sec:modular-stability}{e}
+\ReaderSymbol{sec:line-code-obstruction}{o}
+  {Smaller order}{Asymptotic notation}
+  {A term $o(f)$ divided by $f$ tends to zero as $q$ grows. A term $o(1)$ tends to zero.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{k_0}
+  {Centre of the argument}{Function of q}
+  {The size $q^2/3+4q/3$, which the modular repair argument approaches.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{r}
+  {One third of the plane order}{Power of three}
+  {The number $q/3$, so $n=2r+1$. Each $n$-secant has $r$ points outside the arc.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{\mathcal A}
+  {The arc}{Set of points}
+  {A complete $(K,n)$-arc.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{K}
+  {Arc size}{Positive integer}
+  {The number of points of $\mathcal A$.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{\mathcal D}
+  {Dual set of maximal secants}{Set of points in the dual plane}
+  {The points of the dual plane that correspond to the $n$-secants of $\mathcal A$.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{M}
+  {Incidence matrix}{Symmetric 0-1 matrix}
+  {The matrix of points against lines, made symmetric by fixing a polarity. An entry is one when the point lies on the line.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{\mathbf1}
+  {All-one vector}{Vector}
+  {The vector whose coordinates are all one.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{\mathbf1_{\mathcal A}}
+  {Indicator of the arc}{0-1 vector}
+  {The coordinate at a point is one when the point lies in $\mathcal A$, and zero otherwise.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{\mathbf1_{\mathcal D}}
+  {Indicator of the maximal secants}{0-1 vector}
+  {The coordinate is one at the elements of $\mathcal D$ and zero elsewhere.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderAlias{sec:line-code-obstruction}{\mathbf1_{\mathcal D}}{\mathbf 1_{\mathcal D}}
+\ReaderSymbol{sec:line-code-obstruction}{d}
+  {Degree vector}{Integer vector}
+  {The vector $M\mathbf1_{\mathcal D}$. Its coordinate at $P$ is the number of $n$-secants through $P$.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{d_P}
+  {Degree of a point}{Nonnegative integer}
+  {The number of $n$-secants through $P$. It is at least one when $P$ is outside the arc.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{P}
+  {Point of the plane}{Point}
+  {Any point, on or off the arc.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{T}
+  {Number of maximal secants}{Positive integer}
+  {The number of $n$-secants of $\mathcal A$, which is the size of $\mathcal D$.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{\delta}
+  {Offset of the arc size}{Integer}
+  {The difference between $K$ and the centre $3r^2+4r=q^2/3+4q/3$.}
+  {}
+  {eq:line-code-offsets}
+\ReaderSymbol{sec:line-code-obstruction}{j}
+  {Offset of the secant number}{Integer}
+  {The difference $T-6r$.}
+  {}
+  {eq:line-code-offsets}
+\ReaderSymbol{sec:line-code-obstruction}{u}
+  {Centred degree vector}{Integer vector}
+  {The vector $\mathbf1+3\mathbf1_{\mathcal A}-d$. Its coordinate is four minus the degree on the arc, and one minus the degree outside.}
+  {}
+  {eq:line-code-offsets}
+\ReaderSymbol{sec:line-code-obstruction}{u_P}
+  {Centred degree}{Integer}
+  {The coordinate of $u$ at $P$. It is $4-d_P$ on the arc and $1-d_P$ outside.}
+  {}
+  {eq:line-code-offsets}
+\ReaderSymbol{sec:line-code-obstruction}{E}
+  {Shell defect}{Nonnegative integer}
+  {A sum of one term for each point. The term is zero for degrees 3 and 4 on the arc, and for degrees 1 and 2 outside.}
+  {}
+  {eq:shell-defect-definition}
+\ReaderSymbol{sec:line-code-obstruction}{C_1}
+  {Line code}{Linear code over the field of order three}
+  {$C_1(2,q)$ is spanned over the field with three elements by the indicator vectors of the lines.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{\bar u}
+  {Residue word}{Word of the line code}
+  {The vector $u$ with its coordinates reduced modulo three.}
+  {}
+  {eq:residue-word}
+\ReaderSymbol{sec:line-code-obstruction}{I}
+  {Identity matrix}{Matrix}
+  {The identity matrix of the same size as $M$.}
+  {}
+  {eq:incidence-of-centered-word}
+\ReaderSymbol{sec:line-code-obstruction}{J}
+  {All-one matrix}{Matrix}
+  {The matrix of the same size as $M$ whose entries are all one.}
+  {}
+  {eq:incidence-of-centered-word}
+\ReaderSymbol{sec:line-code-obstruction}{c}
+  {Word of small weight}{Codeword}
+  {A nonzero word of the code generated by the lines.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{sec:line-code-obstruction}{w}
+  {Weight}{Function on words}
+  {The number of nonzero coordinates of a word.}
+  {}
+  {sec:line-code-obstruction}
+\ReaderSymbol{thm:line-code-gap}{C}
+  {Lower limit of the range}{Positive constant}
+  {The range of sizes starts at $\delta=-Cq$. The constant is fixed before $q$ grows.}
+  {}
+  {thm:line-code-gap}
+\ReaderSymbol{thm:line-code-gap}{\varepsilon}
+  {Tolerance}{Positive real number}
+  {The range of sizes ends at $\delta=(1/3-\varepsilon)q$.}
+  {}
+  {thm:line-code-gap}
+\ReaderUse{proof-thm:line-code-gap}{thm:line-code-gap}{C}
+\ReaderUse{proof-thm:line-code-gap}{thm:line-code-gap}{\varepsilon}
+\ReaderSymbol{proof-thm:line-code-gap}{\alpha}
+  {Scaled offset}{Real number}
+  {The ratio $\delta/q$.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{F}
+  {Quadratic pair function}{Function of T}
+  {A lower estimate, from real averages, for twice the excess of pairs of maximal secants that the degrees require. An arc must have $F(T)\le0$.}
+  {}
+  {eq:line-code-cauchy}
+\ReaderSymbol{proof-thm:line-code-gap}{A}
+  {Quadratic coefficient}{Positive real number}
+  {The coefficient of $T^2$ in $F(T)=AT^2-3rT$.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{O}
+  {Bounded multiple}{Asymptotic notation}
+  {A term $O(f)$ is at most a constant times $f$ in absolute value. Subscripts list what the constant may depend on.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderAlias{proof-thm:line-code-gap}{O}{O_{C,\varepsilon},O_{C,\varepsilon,j}}
+\ReaderSymbol{proof-thm:line-code-gap}{z_P}
+  {Balanced residue}{One of -1, 0 and 1}
+  {The representative of $u_P$ modulo three with absolute value at most one.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderAlias{proof-thm:line-code-gap}{z_P}{z}
+\ReaderSymbol{proof-thm:line-code-gap}{R}
+  {Support of the residue word}{Set of points}
+  {The points at which $z_P$ is not zero.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{\mathbf1_R}
+  {Indicator of the support}{0-1 vector}
+  {It is one at the points of $R$ and zero elsewhere.}
+  {}
+  {eq:shell-support-lower}
+\ReaderSymbol{proof-thm:line-code-gap}{w}
+  {Weight of the residue word}{Nonnegative integer}
+  {The number of points in $R$, which is the weight of $\bar u$.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{e_P}
+  {Term of the shell defect}{Nonnegative integer}
+  {The contribution of the point $P$ to $E$.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{t}
+  {Number of generator lines}{Nonnegative integer}
+  {The number of distinct lines in the representation of $\bar u$.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{\varepsilon_i}
+  {Sign of a generator line}{Plus or minus one}
+  {The coefficient of the line $L_i$ in $\bar u$.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{L_i}
+  {Generator line}{Line}
+  {One of the $t$ distinct lines whose signed sum is $\bar u$.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{\mathbf1_{L_i}}
+  {Indicator of a generator line}{0-1 vector}
+  {It is one at the points of $L_i$ and zero elsewhere.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{i}
+  {Index of a generator line}{Integer from 1 to t}
+  {The position of a line in the representation.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{\sigma}
+  {Sum of the signs}{Integer}
+  {The number $\sum_i\varepsilon_i$.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-thm:line-code-gap}{a}
+  {Number of positive lines}{Nonnegative integer}
+  {The number $(t+\sigma)/2$ of generator lines with sign $+1$.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderUse{proof-prop:three-line-rigidity}{proof-thm:line-code-gap}{\alpha}
+\ReaderUse{proof-prop:three-line-rigidity}{proof-thm:line-code-gap}{t}
+\ReaderUse{proof-prop:exact-five-thirds-endpoint}{proof-thm:line-code-gap}{O}
+\ReaderUse{proof-prop:exact-five-thirds-endpoint}{proof-thm:line-code-gap}{z_P}
+\ReaderUse{proof-prop:exact-five-thirds-endpoint}{proof-thm:line-code-gap}{e_P}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{\varepsilon_i}
+  {Sign of a generator line}{Plus or minus one}
+  {The coefficient of the line $L_i$ in the residue word, for $i=1,2,3$.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderAlias{proof-prop:exact-five-thirds-endpoint}{\varepsilon_i}{\varepsilon_1,\varepsilon_2,\varepsilon_3}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{L_1}
+  {First generator line}{Line}
+  {One of the three lines whose signed sum is the residue word.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{L_2}
+  {Second generator line}{Line}
+  {One of the three lines whose signed sum is the residue word.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{L_3}
+  {Third generator line}{Line}
+  {One of the three lines whose signed sum is the residue word.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{\sigma}
+  {Sum of the three signs}{One of -3, -1, 1 and 3}
+  {The number $\varepsilon_1+\varepsilon_2+\varepsilon_3$.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{a}
+  {Number of positive lines}{Integer from 0 to 3}
+  {The number $(3+\sigma)/2$ of generator lines with sign $+1$.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{R_+}
+  {Positive residues}{Set of points}
+  {The points with $z_P=1$.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{R_-}
+  {Negative residues}{Set of points}
+  {The points with $z_P=-1$.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{w}
+  {Weight of the residue word}{Nonnegative integer}
+  {The number of points at which $z_P$ is not zero.}
+  {}
+  {proof-thm:line-code-gap}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{j}
+  {Offset of the secant number}{Integer}
+  {The difference $T-6r$. In the subscripts of $Q$ and $x$, and in $\{i,j,k\}=\{1,2,3\}$, the letter $j$ is an index.}
+  {}
+  {eq:line-code-offsets}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{i}
+  {Index}{Integer}
+  {One of 1, 2 and 3 when it numbers a generator line or its dual point. In $N_i$ and $A_i$ it is a degree.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{k}
+  {Third index}{One of 1, 2 and 3}
+  {The index different from $i$ and $j$.}
+  {}
+  {eq:endpoint-pencil-equation}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{Q_i}
+  {Dual point of a generator line}{Point}
+  {The point of the dual plane that corresponds to the line $L_i$.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderAlias{proof-prop:exact-five-thirds-endpoint}{Q_i}{Q_1,Q_2,Q_3,Q_j}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{p_i}
+  {Indicator of a positive sign}{0 or 1}
+  {The number $(1+\varepsilon_i)/2$. It is one when $L_i$ has a positive sign.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{y_i}
+  {Indicator of membership}{0 or 1}
+  {It is one when $Q_i$ belongs to $\mathcal D$, so that $L_i$ is an $n$-secant.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{x_{ij}}
+  {Degree of a connector}{Nonnegative integer}
+  {The number of points of $\mathcal D$ on the line through $Q_i$ and $Q_j$.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderAlias{proof-prop:exact-five-thirds-endpoint}{x_{ij}}{x_{ik},x_{12},x_{13},x_{23}}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{N_i}
+  {Number of lines of a degree}{Nonnegative integer}
+  {The number of lines of the dual plane that contain exactly $i$ points of $\mathcal D$.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderAlias{proof-prop:exact-five-thirds-endpoint}{N_i}{N_2,N_3,N_4}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{A_i}
+  {Number of arc points of a degree}{Nonnegative integer}
+  {The number of points of $\mathcal A$ whose dual line contains exactly $i$ points of $\mathcal D$.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderAlias{proof-prop:exact-five-thirds-endpoint}{A_i}{A_1,A_3,A_4}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{b}
+  {Arc points of degree one}{Nonnegative integer}
+  {The number $A_1$.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderSymbol{proof-prop:exact-five-thirds-endpoint}{h}
+  {Missing points of degree four}{Nonnegative integer}
+  {The number $N_4-A_4$ of points of degree four that are not in the arc.}
+  {}
+  {proof-prop:exact-five-thirds-endpoint}
+\ReaderUse{proof-thm:characteristic-three}{thm:line-code-gap}{C}
+\ReaderUse{proof-thm:characteristic-three}{thm:characteristic-three}{\varepsilon}
+
+% --- Section 7: The characteristic-two family ---
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{k}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{n}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{q}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{\lambda}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{u}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{v}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{\mathcal K}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{T}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{\rho_n}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{\sigma_n}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{P}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{Q}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{O}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{o}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{\mathcal L^*}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{F}
+\ReaderUse{sec:characteristic-two}{sec:modular-stability}{\Phimin}
+\ReaderSymbol{sec:characteristic-two}{m}
+  {Scale of the family}{Positive integer}
+  {One eighth of the plane order, so $q=8m$ and $n=6m+1$. In Section 4 the scale of this family is twice as large.}
+  {}
+  {sec:characteristic-two}
+\ReaderSymbol{sec:characteristic-two}{c}
+  {Limiting linear coefficient}{Real number}
+  {The limit of the coefficient of $m$ in $k=32m^2+cm+o(m)$. The coefficient of $q$ is $c/8$.}
+  {}
+  {eq:characteristic-two-asymptotic}
+\ReaderSymbol{sec:characteristic-two}{h}
+  {Secant offset}{Integer}
+  {The difference between the number $T$ of maximal secants and $32m$.}
+  {}
+  {eq:characteristic-two-asymptotic}
+\ReaderSymbol{sec:characteristic-two}{e}
+  {External excess}{Nonnegative integer}
+  {The sum of $\sigma_n(Q)-2$ over the external points.}
+  {}
+  {eq:characteristic-two-linear}
+\ReaderSymbol{sec:characteristic-two}{\mathcal E}
+  {Set of even type}{Set of points in the dual plane}
+  {A set that meets every line in an even number of points.}
+  {}
+  {eq:even-type-repair}
+\ReaderSymbol{sec:characteristic-two}{R}
+  {Repair set}{Set of points in the dual plane}
+  {The points where $\mathcal L^*$ and the even-type set $\mathcal E$ differ.}
+  {}
+  {eq:even-type-repair}
+\ReaderSymbol{sec:characteristic-two}{r}
+  {Size of the repair set}{Nonnegative integer}
+  {The number of points of $R$. It stays bounded as $q$ grows.}
+  {}
+  {sec:characteristic-two}
+\ReaderSymbol{sec:characteristic-two}{\delta}
+  {Number of odd lines}{Nonnegative integer}
+  {The number of lines of the dual plane that meet $\mathcal L^*$ in an odd number of points.}
+  {}
+  {sec:characteristic-two}
+\ReaderSymbol{proof-lem:even-type-case}{D}
+  {Signed internal deficiency}{Integer}
+  {The number $6k-nT$, which is the sum of $6-\rho_n(P)$ over the points of the arc.}
+  {}
+  {proof-lem:even-type-case}
+\ReaderSymbol{proof-lem:even-type-case}{S_{\mathrm{aff}}}
+  {Unrestricted pair slack}{Linear estimate}
+  {The number of pairs left over by the least pair count when parity is ignored, to first order in $m$. When $D<0$ it is an upper bound for that number.}
+  {}
+  {proof-lem:even-type-case}
+\ReaderUse{proof-thm:characteristic-two}{proof-lem:even-type-case}{D}
+\ReaderUse{proof-thm:characteristic-two}{thm:characteristic-two}{\varepsilon}
+\ReaderSymbol{proof-thm:characteristic-two}{c_m}
+  {Linear coefficient of the arc size}{Bounded real number}
+  {The number $(k-32m^2)/m$, which tends to $c$ along the chosen sequence.}
+  {}
+  {proof-thm:characteristic-two}
+\ReaderSymbol{proof-thm:characteristic-two}{z}
+  {Possible degree}{Integer}
+  {Any integer that a degree could equal.}
+  {}
+  {proof-thm:characteristic-two}
+
+% --- Section 8: Blocking sets and projective codes ---
+\ReaderSymbol{sec:translations}{k}
+  {Arc size}{Positive integer}
+  {The number of points of the arc. The code formed from these points has length $k$.}
+  {}
+  {sec:translations}
+\ReaderSymbol{sec:translations}{n}
+  {Largest line intersection}{Positive integer}
+  {No line meets the arc in more than $n$ points, and some line meets it in exactly $n$.}
+  {}
+  {sec:translations}
+\ReaderSymbol{sec:translations}{q}
+  {Plane order or field size}{Positive integer}
+  {The order of the projective plane. For $\PG(r-1,q)$ and for codes it is the number of elements of the field.}
+  {}
+  {sec:translations}
+\ReaderUse{sec:translations}{sec:modular-stability}{\lambda}
+\ReaderUse{sec:translations}{sec:modular-stability}{u}
+\ReaderUse{sec:translations}{sec:modular-stability}{v}
+\ReaderUse{sec:translations}{sec:modular-stability}{\mathcal K}
+\ReaderUse{sec:translations}{sec:modular-stability}{\sigma_n}
+\ReaderUse{sec:translations}{sec:modular-stability}{Q}
+\ReaderUse{sec:translations}{sec:modular-stability}{O}
+\ReaderUse{sec:translations}{sec:modular-stability}{\PG}
+\ReaderUse{sec:translations}{sec:modular-stability}{p}
+\ReaderUse{sec:translations}{sec:modular-stability}{e}
+\ReaderUse{sec:translations}{sec:modular-stability}{m}
+\ReaderUse{sec:translations}{sec:introduction}{r}
+\ReaderUse{sec:translations}{sec:introduction}{h_*}
+\ReaderUse{sec:translations}{sec:introduction}{[k,r,k-n]_q}
+\ReaderSymbol{sec:translations}{[k,3,k-n]_q}
+  {Code parameters}{Length, dimension and minimum distance}
+  {A linear code over the field with $q$ elements, of length $k$, dimension three and minimum distance $k-n$.}
+  {}
+  {sec:translations}
+\ReaderSymbol{cor:blocking-set-form}{B}
+  {Complement of the arc}{Minimal multiple blocking set}
+  {The points outside the arc. Every line meets this set in at least $q/3$ points.}
+  {}
+  {cor:blocking-set-form}
+\ReaderSymbol{cor:blocking-set-form}{h}
+  {Exponent of the field order}{Positive integer}
+  {The plane has order $q=3^h$.}
+  {}
+  {cor:blocking-set-form}
+\ReaderUse{cor:blocking-set-form}{paper-start}{o}
+\ReaderSymbol{eq:projective-design-parameters}{q}
+  {Field size}{Prime power}
+  {The number of elements of the field.}
+  {}
+  {eq:projective-design-parameters}
+\ReaderSymbol{eq:projective-design-parameters}{v}
+  {Number of points}{Positive integer}
+  {The number $(q^r-1)/(q-1)$ of points of $\PG(r-1,q)$, which is also the number of hyperplanes.}
+  {}
+  {eq:projective-design-parameters}
+\ReaderSymbol{eq:projective-design-parameters}{K}
+  {Points on a hyperplane}{Positive integer}
+  {The number of points on a hyperplane of $\PG(r-1,q)$.}
+  {}
+  {eq:projective-design-parameters}
+\ReaderSymbol{eq:projective-design-parameters}{\Lambda}
+  {Points on two hyperplanes}{Positive integer}
+  {The number of points shared by two hyperplanes of $\PG(r-1,q)$.}
+  {}
+  {eq:projective-design-parameters}
+\ReaderSymbol{cor:projective-codes}{k}
+  {Code length}{Positive integer}
+  {The number of columns of the code.}
+  {}
+  {cor:projective-codes}
+\ReaderSymbol{cor:projective-codes}{n}
+  {Largest hyperplane intersection}{Positive integer}
+  {The largest number of columns of the code on a hyperplane. The hyperplanes with $n$ columns correspond to the codewords of least weight.}
+  {}
+  {cor:projective-codes}
+\ReaderUse{cor:projective-codes}{eq:projective-design-parameters}{q}
+\ReaderUse{proof-cor:projective-codes}{cor:projective-codes}{n}
+\ReaderUse{proof-cor:projective-codes}{cor:projective-codes}{q}
+\ReaderSymbol{cor:projective-codes}{C}
+  {Projective code}{Linear code}
+  {A code of length $k$, dimension $r$ and minimum distance $k-n$. Its columns represent distinct points of the projective space.}
+  {}
+  {cor:projective-codes}
+\ReaderSymbol{cor:projective-codes}{\cS}
+  {Selected hyperplanes}{Family of hyperplanes}
+  {The hyperplanes that contain exactly $n$ columns of the code. They correspond to the codewords of least weight.}
+  {}
+  {cor:projective-codes}
+\ReaderSymbol{cor:projective-codes}{T}
+  {Number of selected hyperplanes}{Nonnegative integer}
+  {The size of the family $\cS$.}
+  {}
+  {cor:projective-codes}
+\ReaderSymbol{prop:two-character-inverse}{B}
+  {Two-character set}{Set of points in the dual plane}
+  {Every line of the dual plane meets this set in $\lambda$ or $a$ points.}
+  {}
+  {prop:two-character-inverse}
+\ReaderSymbol{prop:two-character-inverse}{\lambda}
+  {Smaller line character}{Positive integer}
+  {The smaller of the two intersection sizes. It turns out to be the number of $n$-secants through each external point.}
+  {}
+  {prop:two-character-inverse}
+\ReaderSymbol{prop:two-character-inverse}{a}
+  {Larger line character}{Positive integer}
+  {The larger of the two intersection sizes.}
+  {}
+  {prop:two-character-inverse}
+\ReaderSymbol{prop:two-character-inverse}{d}
+  {Difference of the characters}{Positive integer}
+  {The number $a-\lambda$. It divides $q$.}
+  {}
+  {prop:two-character-inverse}
+\ReaderSymbol{prop:two-character-inverse}{\cS}
+  {Selected lines}{Family of lines}
+  {The lines of the original plane that correspond to the points of $B$.}
+  {}
+  {prop:two-character-inverse}
+\ReaderSymbol{prop:two-character-inverse}{\mathcal A}
+  {Recovered arc}{Set of points}
+  {The points that lie on exactly $a$ lines of $\cS$.}
+  {}
+  {prop:two-character-inverse}
+\ReaderSymbol{prop:two-character-inverse}{P}
+  {Point of the plane}{Point}
+  {Any point of the original plane.}
+  {}
+  {prop:two-character-inverse}
+\ReaderUse{proof-prop:two-character-inverse}{prop:two-character-inverse}{B}
+\ReaderUse{proof-prop:two-character-inverse}{prop:two-character-inverse}{\lambda}
+\ReaderUse{proof-prop:two-character-inverse}{prop:two-character-inverse}{a}
+\ReaderUse{proof-prop:two-character-inverse}{prop:two-character-inverse}{d}
+\ReaderUse{proof-prop:two-character-inverse}{prop:two-character-inverse}{\cS}
+\ReaderUse{proof-prop:two-character-inverse}{prop:two-character-inverse}{\mathcal A}
+\ReaderSymbol{proof-prop:two-character-inverse}{x}
+  {Point of the dual plane}{Point}
+  {Any point of the dual plane, in $B$ or not.}
+  {}
+  {proof-prop:two-character-inverse}
+\ReaderSymbol{proof-prop:two-character-inverse}{N_a}
+  {Lines of the larger character}{Function on the dual plane}
+  {The value $N_a(x)$ is the number of lines through $x$ that meet $B$ in $a$ points.}
+  {}
+  {proof-prop:two-character-inverse}
+\ReaderSymbol{proof-prop:two-character-inverse}{L}
+  {Line of the dual plane}{Line}
+  {Any line of the dual plane.}
+  {}
+  {proof-prop:two-character-inverse}
+\ReaderSymbol{proof-prop:two-character-inverse}{\ell}
+  {Line of the original plane}{Line}
+  {Any line of the original plane.}
+  {}
+  {proof-prop:two-character-inverse}
+\ReaderSymbol{proof-prop:two-character-inverse}{\ell^*}
+  {Dual point of a line}{Point of the dual plane}
+  {The point of the dual plane that corresponds to the line $\ell$.}
+  {}
+  {proof-prop:two-character-inverse}
+
+% --- Section 9: Concluding remarks ---
+\ReaderUse{sec:conclusion}{sec:modular-stability}{k}
+\ReaderUse{sec:conclusion}{sec:modular-stability}{n}
+\ReaderUse{sec:conclusion}{sec:translations}{\lambda}
+\ReaderUse{sec:conclusion}{sec:translations}{p}
+\ReaderUse{sec:conclusion}{sec:translations}{O}

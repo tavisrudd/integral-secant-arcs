@@ -1,7 +1,7 @@
 # Export provenance
 
 - Public repository: `https://github.com/tavisrudd/integral-secant-arcs`
-- Exported-content SHA-256: `e6695557d2ee42023a20ae0597144fefc2c18ac834dae77295e9f881dc956aa6`
+- Exported-content SHA-256: `b74554000a3fd1c90f54685be5cbc91da118716a749e57f7e67dd52a79a06f01`
 - Export method: deterministic, content-addressed source materialization.
 - File hashes are recorded in `export-manifest.json`; the public Git commit is the repository's own `git rev-parse HEAD`.
-- Private source-authority and exporter-registry identifiers are deliberately not part of this public provenance record.
+not part of this public provenance record.

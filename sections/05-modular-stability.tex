@@ -1,4 +1,4 @@
-\section{Modular stability and completeness}\label{sec:modular-stability}
+\section{Modular stability and completeness}\label{sec:modular-stability}\ReaderCites{SWmodp,CsajbokWeiner,AdriaensenSzonyiWeiner}
 
 Assume now that the plane is \(\PG(2,q)\), where \(q=p^e\).  Dualizing the
 set of \(n\)-secants gives a point set \(\mathcal L^*\) in the dual plane.
@@ -52,7 +52,7 @@ suppose every external point of a \((k,n)\)-arc lies on at least
 Moreover, \(\mathcal L^*\) can be changed at \(O(1)\) distinct support points
 into a multiset meeting every line in \(\lambda\pmod p\) points.
 \imports{SWmodp:repair}
-\end{proposition}
+\end{proposition}\ReaderCites{SWmodp}
 
 \begin{proof}
 Write \(k=udm^2+c_m m\), where \(c_m\) is bounded.  By
@@ -109,7 +109,7 @@ the support modulo \(p\), deleting any point whose correction coefficient is
 zero; every listed support point therefore has nonzero coefficient modulo
 \(p\).
 \imports{SWmodp:repair}
-\uses{lem:secant-number-near-equality,cor:n-secant-feasibility}
+\uses{lem:secant-number-near-equality,cor:n-secant-feasibility,lem:pencil-bounds,lem:degree-extrema}
 \end{proof}
 
 The following observation is where completeness re-enters the modular
@@ -154,7 +154,7 @@ On the other hand, the incidence sum gives the exact first-order expression
  =uv\bigl(c-L(h)\bigr)m+o(m).
 \end{equation}
 Comparing \eqref{eq:repair-excess-lower} and
-\eqref{eq:repair-excess-exact} proves \eqref{eq:repair-support-bound}.
+\eqref{eq:repair-excess-exact} proves \eqref{eq:repair-support-bound}.\proves{lem:repair-support}\uses{lem:pencil-bounds}
 \end{proof}
 
 There is a useful restriction when \(r=1\).  Summing the line intersections
@@ -188,6 +188,7 @@ Let \(\mathcal K\) be a complete \((k,n)\)-arc with parameters
 dual point set of all its \(n\)-secants.  If \(c<4\) and every line meets
 \(\mathcal L^*\) in \(1\pmod3\) points, then
 the exact pair identity \eqref{eq:n-secant-pairs} cannot hold.
+\uses{lem:pencil-bounds}
 \end{lemma}
 
 \begin{proof}
@@ -214,7 +215,7 @@ require
 \[
  5c-h-18\ge \frac{D+E}{m}+o(1)=5c-h-9+o(1),
 \]
-which is impossible.
+which is impossible.\proves{lem:no-uncorrected-characteristic-three}\uses{lem:pencil-bounds,cor:n-secant-feasibility,thm:factor-pair}
 \end{proof}
 
 \begin{proposition}[Characteristic-three modular-repair bound]
@@ -228,7 +229,7 @@ satisfies
 \]
 \imports{SWmodp:repair}
 \lean{characteristicThree_affine_bounds}
-\end{proposition}
+\end{proposition}\ReaderCites{SWmodp}
 
 \begin{proof}
 Suppose the assertion fails.  For some \(\varepsilon>0\), pass to a sequence
@@ -288,5 +289,5 @@ bound \(c\ge(18+h)/5\), this yields
 where \(r_{\min}(h)=2\) for \(h\equiv1\pmod3\) and is one otherwise.  This
 contradicts the chosen sequence and proves the proposition.
 \imports{SWmodp:repair}
-\uses{lem:repair-support,lem:no-uncorrected-characteristic-three,cor:n-secant-feasibility}
+\proves{prop:characteristic-three-modular-bound}\uses{lem:repair-support,lem:no-uncorrected-characteristic-three,cor:n-secant-feasibility,lem:secant-number-near-equality,thm:factor-pair,lem:pencil-bounds,lem:degree-extrema}
 \end{proof}

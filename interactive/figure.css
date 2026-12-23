@@ -1,0 +1,13 @@
+.isa .isa-plot line { fill:none; stroke-linecap:round }
+.isa .isa-plot .grid { stroke:var(--rule); stroke-width:.8 }
+.isa .isa-plot .out { fill:color-mix(in srgb,var(--muted) 22%,transparent) }
+.isa .isa-plot .cover { stroke:var(--blue); stroke-width:2 }
+.isa .isa-plot .pairs { stroke:var(--rust); stroke-width:2; stroke-dasharray:7 4 }
+.isa .isa-plot .floor { stroke:var(--ink); stroke-width:1.2; stroke-dasharray:1.5 4 }
+.isa .isa-plot .dot { fill:var(--ink) }
+.isa .isa-plot .pick { fill:var(--paper); stroke:var(--ink); stroke-width:2.2 }
+.isa .isa-slider { display:flex; flex:1 1 13em; align-items:center; gap:.7em }
+.isa .isa-slider span { min-width:max-content }
+#reader .isa .isa-slider output { font:inherit; color:inherit; display:inline-block; min-width:1.4em }
+#reader .isa td:first-child { text-align:left }
+#reader .isa td:last-child { text-align:right; white-space:nowrap }

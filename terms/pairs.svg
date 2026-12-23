@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 225" width="780" height="675" font-family="STIX Two Text, Georgia, serif" font-size="15">
+<path d="M34.0 196H252.4M34.0 196V23.2" fill="none" stroke="var(--muted)" stroke-width="1"/>
+<path d="M86.00 196.00L88.60 195.29L91.20 194.51L93.80 193.67L96.40 192.76L99.00 191.78L101.60 190.74L104.20 189.62L106.80 188.44L109.40 187.19L112.00 185.88L114.60 184.49L117.20 183.04L119.80 181.52L122.40 179.94L125.00 178.28L127.60 176.56L130.20 174.77L132.80 172.91L135.40 170.99L138.00 169.00L140.60 166.94L143.20 164.81L145.80 162.62L148.40 160.36L151.00 158.03L153.60 155.64L156.20 153.17L158.80 150.64L161.40 148.04L164.00 145.38L166.60 142.64L169.20 139.84L171.80 136.97L174.40 134.03L177.00 131.03L179.60 127.96L182.20 124.82L184.80 121.62L187.40 118.34L190.00 115.00L192.60 111.59L195.20 108.11L197.80 104.57L200.40 100.96L203.00 97.28L205.60 93.54L208.20 89.72L210.80 85.84L213.40 81.89L216.00 77.88L218.60 73.79L221.20 69.64L223.80 65.42L226.40 61.13L229.00 56.78L231.60 52.36L234.20 47.87L236.80 43.32L239.40 38.69L242.00 34.00" fill="none" stroke="var(--rust)" stroke-width="1.8" stroke-dasharray="6 4"/>
+<path d="M86 196.0L138 169.0L190 115.0L242 34.0" fill="none" stroke="var(--blue)" stroke-width="2"/>
+<circle cx="86" cy="196.0" r="4.5" fill="var(--ink)"/>
+<circle cx="138" cy="169.0" r="4.5" fill="var(--ink)"/>
+<circle cx="190" cy="115.0" r="4.5" fill="var(--ink)"/>
+<circle cx="242" cy="34.0" r="4.5" fill="var(--ink)"/>
+<path d="M164.0 196V145.38" fill="none" stroke="var(--muted)" stroke-width="1" stroke-dasharray="2 3"/>
+<circle cx="164.0" cy="142" r="4.5" fill="var(--paper)" stroke="var(--blue)" stroke-width="2"/>
+<circle cx="164.0" cy="145.38" r="3" fill="var(--rust)"/>
+<text x="86" y="214" text-anchor="middle" fill="var(--ink)">1</text>
+<text x="138" y="214" text-anchor="middle" fill="var(--ink)">2</text>
+<text x="164.0" y="214" text-anchor="middle" fill="var(--ink)">2½</text>
+<text x="190" y="214" text-anchor="middle" fill="var(--ink)">3</text>
+<text x="242" y="214" text-anchor="middle" fill="var(--ink)">4</text>
+<text x="25" y="201" text-anchor="end" fill="var(--ink)">0</text>
+<text x="25" y="174" text-anchor="end" fill="var(--ink)">1</text>
+<text x="25" y="120" text-anchor="end" fill="var(--ink)">3</text>
+<text x="25" y="39" text-anchor="end" fill="var(--ink)">6</text>
+</svg>

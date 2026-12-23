@@ -1,4 +1,4 @@
-\section{The characteristic-two family}\label{sec:characteristic-two}
+\section{The characteristic-two family}\label{sec:characteristic-two}\ReaderCites{SWeven}
 
 We turn to the ordered factorization \((u,v)=(2,1)\).  Thus
 \[
@@ -58,7 +58,7 @@ restriction raises its minimum by \(e/2\).  The total increase is
  \frac{D+e}{2}=(4c-2h-24)m+o(m).
 \]
 In either branch, feasibility forces \(S_{\mathrm{aff}}\) to be at least this
-large, which simplifies to \(c\ge16\).
+large, which simplifies to \(c\ge16\).\uses{lem:pencil-bounds,cor:n-secant-feasibility}
 \end{proof}
 
 \begin{lemma}[Parity of the repair]\label{lem:repair-parity}
@@ -91,7 +91,7 @@ If \(r\) is odd, then \(r\ge1\) and hence \(e\ge q/4-O(1)=2m-O(1)\).
 If \(r\) is even, then \(r\ge2\); taking the union of two generator lines
 loses only their intersection, and \(e\ge q/2-O(1)=4m-O(1)\).  Comparing
 with \eqref{eq:characteristic-two-linear} proves
-\eqref{eq:odd-repair-bound} and \eqref{eq:even-repair-bound}.
+\eqref{eq:odd-repair-bound} and \eqref{eq:even-repair-bound}.\uses{lem:pencil-bounds}
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm:characteristic-two}]
@@ -142,7 +142,7 @@ whose minimum over even \(h\) is \(37/3\), attained at \(h=-2\).  Both
 contradict the chosen sequence.  Since \(q=8m\), this proves
 \eqref{eq:characteristic-two-bound}.
 \imports{SWeven:repair}
-\uses{lem:even-type-case,lem:repair-parity,lem:secant-number-near-equality}
+\proves{thm:characteristic-two}\uses{lem:even-type-case,lem:repair-parity,lem:secant-number-near-equality,cor:n-secant-feasibility,lem:pencil-bounds,lem:degree-extrema,thm:factor-pair}
 \end{proof}
 
 The parity argument uses only the repair theorem and the fact that an
